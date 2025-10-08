@@ -1,1 +1,16 @@
-Hello World!
+@'
+# Prueba-EBAC
+
+Ejemplo simple en Python.
+
+- b = 5
+- c = 7
+- a = b + c * 9
+'@ > README
+
+@'
+b = 5
+c = 7
+a = b + c * 9
+print(a)
+'@ > main.py
